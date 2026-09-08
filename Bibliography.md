@@ -3,7 +3,7 @@
   * [Secrets of the javascript Ninja](https://www.manning.com/books/secrets-of-the-javascript-ninja-second-edition) (by John Resig) - 2nd Edition
   * [Exploring ES6](http://exploringjs.com/es6/)
   * [Exploring ES2016 and ES2017](http://exploringjs.com/es2016-es2017/index.html)
-  * [ECMAScript 6 — New Features: Overview & Comparison](http://es6-features.org/)
+  * [ECMAScript 6 ](https://262.ecma-international.org/6.0/)
   * Apontamentos da aula.
 
 * NodeJS
